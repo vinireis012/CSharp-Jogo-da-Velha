@@ -14,6 +14,8 @@ namespace UC11_Jogo_da_Velha_GRÁFICO
     public partial class Form1 : Form
     {
         string jogada = "O";
+        string acertou = "N";   
+        int tentativas = 0;
 
         public Form1()
         {
@@ -22,38 +24,68 @@ namespace UC11_Jogo_da_Velha_GRÁFICO
 
         private void TesteJogadas()
         {
+            // VALIDA VERTICAS
             if (label1.Text == label4.Text && label4.Text == label7.Text && label4.Text != "?")
             {
                 MessageBox.Show("Jogador " + label4.Text + " ganhou!");
+                acertou = "S";
             }
             if (label2.Text == label5.Text && label5.Text == label8.Text && label5.Text != "?")
             {
                 MessageBox.Show("Jogador " + label5.Text + " ganhou!");
+                acertou = "S";
             }
             if (label3.Text == label6.Text && label6.Text == label9.Text && label6.Text != "?")
             {
                 MessageBox.Show("Jogador " + label6.Text + " ganhou!");
+                acertou = "S";
             }
+
+            // VALIDA HORIZONTAIS
             if (label1.Text == label2.Text && label2.Text == label3.Text && label2.Text != "?")
             {
                 MessageBox.Show("Jogador " + label2.Text + " ganhou!");
+                acertou = "S";
             }
             if (label4.Text == label5.Text && label5.Text == label6.Text && label5.Text != "?")
             {
                 MessageBox.Show("Jogador " + label5.Text + " ganhou!");
+                acertou = "S";
             }
             if (label7.Text == label8.Text && label8.Text == label9.Text && label7.Text != "?")
             {
                 MessageBox.Show("Jogador " + label8.Text + " ganhou!");
+                acertou = "S";
             }
+
+            // VALIDA DIAGONAIS
             if (label1.Text == label5.Text && label5.Text == label9.Text && label5.Text != "?")
             {
                 MessageBox.Show("Jogador " + label5.Text + " ganhou!");
+                acertou = "S";
             }
-            if(label1.Text == label5.Text && label5.Text == label9.Text && label5.Text != "?")
+            if(label3.Text == label5.Text && label5.Text == label7.Text && label5.Text != "?")
             {
                 MessageBox.Show("Jogador " + label5.Text + " ganhou!");
+                acertou = "S";
             }
+
+            if (acertou == "N")
+            {
+                tentativas++; //tentativas = tentativas + 1
+            }
+            else
+            {
+                acertou = "N";
+            }
+
+            //MessageBox.Show(tentativas.ToString());
+            
+            if (tentativas == 9)
+            {
+                MessageBox.Show("Deu velha!");
+            }
+
         }
 
 

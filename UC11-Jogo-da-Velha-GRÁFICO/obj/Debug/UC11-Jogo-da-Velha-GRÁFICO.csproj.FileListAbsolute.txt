@@ -18,3 +18,13 @@ T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\# ALUNOS\Vinicius Moura Rei
 T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\# ALUNOS\Vinicius Moura Reis\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.csproj.CoreCompileInputs.cache
 T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\# ALUNOS\Vinicius Moura Reis\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.exe
 T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\# ALUNOS\Vinicius Moura Reis\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.pdb
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\bin\Debug\UC11-Jogo-da-Velha-GRÁFICO.exe.config
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\bin\Debug\UC11-Jogo-da-Velha-GRÁFICO.exe
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\bin\Debug\UC11-Jogo-da-Velha-GRÁFICO.pdb
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.csproj.AssemblyReference.cache
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11_Jogo_da_Velha_GRÁFICO.Form1.resources
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11_Jogo_da_Velha_GRÁFICO.Properties.Resources.resources
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.csproj.GenerateResource.cache
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.csproj.CoreCompileInputs.cache
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.exe
+C:\Users\vinicius.mreis4\source\repos\UC11-Jogo-da-Velha-GRÁFICO\UC11-Jogo-da-Velha-GRÁFICO\obj\Debug\UC11-Jogo-da-Velha-GRÁFICO.pdb
